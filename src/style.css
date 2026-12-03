@@ -3,11 +3,11 @@ html, body { width: 1024px; height: 1024px; overflow: hidden; }
 body { background: #f6f1e6; font-family: Inter, "DejaVu Sans", sans-serif; color: #1b1f2a; padding: 8px; }
 
 /* masthead */
-.mast { background: #14213d; color: #fff; padding: 8px 16px 8px; display: flex; justify-content: space-between; align-items: flex-end; }
-.mast .kick { color: #f2c14e; font-size: 12px; font-weight: 800; letter-spacing: 2px; }
+.mast { background: #14213d; color: #fff; padding: 7px 16px 7px; }
+.mast .kick { color: #f2c14e; font-size: 12px; font-weight: 800; letter-spacing: 2px; display: flex; justify-content: space-between; }
+.mast .kick .meta { letter-spacing: 1px; }
 .mast h1 { font-family: C059, "Bitstream Charter", serif; font-size: 50px; line-height: 1.0; font-weight: 700; white-space: nowrap; letter-spacing: -.5px; }
-.mast .meta { text-align: right; color: #f2c14e; font-size: 11.5px; font-weight: 700; letter-spacing: 1px; line-height: 1.55; white-space: nowrap; }
-.mast .meta b { color: #fff; }
+.mast .dek { color: #e6ebf5; font-size: 15px; font-weight: 600; margin-top: 3px; white-space: nowrap; }
 
 /* day in numbers */
 .nums { display: grid; grid-template-columns: 112px repeat(6, 1fr); background: #1f3157; color: #fff; padding: 6px 10px; gap: 6px; border-top: 3px solid #b3261e; }
@@ -35,7 +35,7 @@ body { background: #f6f1e6; font-family: Inter, "DejaVu Sans", sans-serif; color
 .reg { color: #b3261e; font-size: 10.5px; font-weight: 800; letter-spacing: .6px; }
 .small .reg { font-size: 9px; }
 .p h2 { font-family: C059, "Bitstream Charter", serif; font-size: 21px; line-height: 1.12; margin: 2px 0 3px; }
-.small h2 { font-size: 14.5px; line-height: 1.13; }
+.small h2 { font-size: 15px; line-height: 1.1; }
 .p p { font-size: 12px; line-height: 1.32; color: #333a48; flex: 1; }
 .small p { font-size: 10.5px; line-height: 1.28; }
 .foot { display: flex; justify-content: space-between; align-items: center; margin-top: 4px; }
@@ -61,3 +61,4 @@ body { background: #f6f1e6; font-family: Inter, "DejaVu Sans", sans-serif; color
 .notday { margin-top: 6px; background: #fbe9e6; border: 1px solid #e0a39b; border-radius: 4px; padding: 4px 10px; font-size: 10.5px; line-height: 1.4; }
 .notday b { color: #b3261e; letter-spacing: .5px; }
 .legend { margin-top: 3px; font-size: 9.5px; color: #6b7080; display: flex; justify-content: space-between; }
+.mast .kick .meta b { color: #fff; }

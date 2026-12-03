@@ -6,6 +6,10 @@ CLAIM (one side, unverified), TODAY (scheduled for 3 Dec), FORECAST (timed event
 
 DATE = "Thursday 3 December 2026"
 
+# One line under the date: the day at a glance.
+DEK = ("Ukraine counts 25 dead · Kim leaves China · 224 dead off Mauritania · "
+       "November past 2°C · Europa Clipper flies by Earth tonight")
+
 NUMBERS = [
     ("25", "killed across Ukraine"),
     ("224", "dead off Mauritania"),
@@ -37,22 +41,22 @@ LEAD = [
 PANELS = [
     ("boat", "224 / 171", "AFRICA · MIGRATION",
      "224 dead, 171 saved off Mauritania",
-     "Boat from Bargny, Senegal, had ~395 aboard for the Canaries.",
+     "Boat from Senegal had ~395 aboard, bound for the Canaries.",
      "BBC", "REPORTED", -17.0, 20.9),
     ("riyadh", "4 INJURED", "SAUDI ARABIA",
      "Houthi missile debris hits Riyadh tower",
-     "Missile intercepted over the capital; office block struck.",
+     "Intercepted over the capital; an office block is hit.",
      "ARAB NEWS · SPA", "CONFIRMED", 46.7, 24.7),
     ("chip", "10:00 ET", "UNITED STATES · TECH",
-     "Nvidia's Huang testifies on China chips",
+     "Nvidia's Huang faces Senate on chips",
      "Banking Committee asks if AI chips slipped past export curbs.",
      "AL JAZEERA", "TODAY", -77.0, 38.9),
     ("blockade", "85.8% INFLATION", "IRAN · ENERGY",
      "Iran vows to break the US naval blockade",
-     "Dollar at 305,200 tomans; 33 ship strikes in Hormuz in November.",
+     "Dollar at 305,200 tomans; 33 Hormuz ship strikes in Nov.",
      "TOI · GUARDIAN", "REPORTED", 56.3, 26.6),
     ("church", "LEO XIV", "VATICAN · WEST BANK",
-     "Pope condemns attacks on West Bank churches",
+     "Pope condemns West Bank church attacks",
      "Calls Taybeh church arson 'racist and anti-Christian'.",
      "AP", "CONFIRMED", 35.3, 31.9),
     ("haiti", "TROOPS IN", "HAITI · SECURITY",

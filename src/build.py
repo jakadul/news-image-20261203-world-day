@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from stories import DATE, NUMBERS, LEAD, PANELS, ALSO, NOT_TODAY  # noqa: E402
+from stories import DATE, DEK, NUMBERS, LEAD, PANELS, ALSO, NOT_TODAY  # noqa: E402
 from scenes import SCENES  # noqa: E402
 from worldmap import world_map  # noqa: E402
 
@@ -26,9 +26,10 @@ def page():
     pins = [(i + 1, s[7], s[8]) for i, s in enumerate(stories) if s[7] is not None]
 
     out = ['<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head><body>']
-    out.append(f'<div class="mast"><div><div class="kick">THE WORLD IN ONE DAY</div><h1>{DATE}</h1></div>'
-               f'<div class="meta"><b>{total} STORIES · 20+ COUNTRIES</b><br>EVERY STORY SOURCED<br>'
-               f'TIMES UTC UNLESS MARKED</div></div>')
+    out.append(f'<div class="mast"><div class="kick"><span>THE WORLD IN ONE DAY</span>'
+               f'<span class="meta"><b>{total} STORIES · 20+ COUNTRIES</b> · EVERY STORY SOURCED · '
+               f'TIMES UTC UNLESS MARKED</span></div><h1>{DATE}</h1>'
+               f'<div class="dek">{e(DEK)}</div></div>')
     out.append('<div class="nums"><div class="lbl">THURSDAY<br>IN NUMBERS</div>'
                + "".join(f'<div class="n"><b>{e(v)}</b><span>{e(t)}</span></div>' for v, t in NUMBERS) + '</div>')
     out.append('<div class="row lead">' + "".join(panel(i + 1, s) for i, s in enumerate(LEAD)) + '</div>')
