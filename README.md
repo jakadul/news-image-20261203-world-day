@@ -13,10 +13,10 @@ under "Also on Thursday 3 December" and a date check naming items that belong to
 
 | # | Story | Source |
 |---|-------|--------|
-| 1 | Ukraine counts at least 25 dead from Russian strikes; Kyiv mall strike kills 4 Thursday | BBC, Washington Post, Reuters |
+| 1 | Ukraine counts 25 dead from Wednesday's Russian strikes; a Kyiv mall strike kills 4 more on Thursday | BBC, Washington Post, Reuters |
 | 2 | Kim Jong Un ends his China state visit (NIS expected his return on 3 Dec) | Yonhap, Korea Herald |
 | 3 | November passes 2°C above pre-industrial (daily record 2.24°C on 23 Nov) | AFP analysis of Copernicus ERA5 |
-| 4 | Boat from Senegal capsizes off Mauritania: 224 dead, 171 survivors of ~395 | BBC |
+| 4 | Up to 224 feared dead off Mauritania after a boat from Senegal (~395 aboard, 171 survived) capsized; toll disputed, first reported 1 Dec | BBC |
 | 5 | Intercepted Houthi missile debris hits a Riyadh office tower, 4 injured | Arab News |
 | 6 | Nvidia's Jensen Huang before the Senate Banking Committee on AI chips and China, 10:00 ET | Al Jazeera, Senate Banking |
 | 7 | Iran vows to break the US naval blockade; inflation 85.8%, dollar at 305,200 tomans | Times of Israel, Guardian (via 10 Things) |

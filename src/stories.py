@@ -7,23 +7,23 @@ CLAIM (one side, unverified), TODAY (scheduled for 3 Dec), FORECAST (timed event
 DATE = "Thursday 3 December 2026"
 
 # One line under the date: the day at a glance.
-DEK = ("Ukraine counts 25 dead · Kim leaves China · 224 dead off Mauritania · "
-       "November past 2°C · Europa Clipper flies by Earth tonight")
+DEK = ("Ukraine counts 25 dead · Kim leaves China · 224 feared dead off Mauritania · "
+       "November past 2°C · Clipper passes Earth tonight")
 
 NUMBERS = [
-    ("25", "killed across Ukraine"),
-    ("224", "dead off Mauritania"),
+    ("25", "killed across Ukraine, Wed"),
+    ("224", "feared dead off Mauritania"),
     ("2°C+", "November above pre-industrial"),
     ("20:14 UTC", "Europa Clipper passes Earth"),
-    ("19m", "acutely hungry in Sudan"),
+    ("19 mn", "acutely hungry in Sudan"),
     ("−208", "Dow futures, points"),
 ]
 
 # Panels: (scene, corner number, region · topic, headline, one line, source, badge, map lon, map lat)
 LEAD = [
     ("war", "25 KILLED", "UKRAINE · WAR",
-     "Ukraine counts at least 25 dead from Russian strikes",
-     "German embassy and National Opera hit in Kyiv; 90+ hurt. Thursday: a strike on an Obolon mall kills 4.",
+     "Ukraine counts 25 dead from Wednesday's strikes",
+     "German embassy and National Opera hit in Kyiv; 90+ hurt. Thursday: an Obolon mall strike kills 4 more.",
      "BBC · REUTERS", "CONFIRMED", 30.5, 50.4,
      "Strikes now hit embassies; NATO warns the war could spread."),
     ("train", "VISIT ENDS", "CHINA · NORTH KOREA",
@@ -39,9 +39,9 @@ LEAD = [
 ]
 
 PANELS = [
-    ("boat", "224 / 171", "AFRICA · MIGRATION",
-     "224 dead, 171 saved off Mauritania",
-     "Boat from Senegal had ~395 aboard, bound for the Canaries.",
+    ("boat", "224 FEARED", "AFRICA · MIGRATION",
+     "Up to 224 feared dead off Mauritania",
+     "~395 left Senegal for the Canaries; 171 survived. Toll disputed.",
      "BBC", "REPORTED", -17.0, 20.9),
     ("riyadh", "4 INJURED", "SAUDI ARABIA",
      "Houthi missile debris hits Riyadh tower",
@@ -69,7 +69,7 @@ PANELS = [
      "NASA JPL", "FORECAST", -20.0, 10.0),
     ("famine", "$2.8BN GAP", "AFRICA · HUNGER",
      "UN warns famine risk is rising in Africa",
-     "Sudan 19m+ acutely hungry; Somalia 1.5m in emergency.",
+     "Sudan: 19 million acutely hungry; Somalia: 1.5 million.",
      "UN · AL JAZEERA", "OFFICIAL", 32.5, 15.6),
     ("jets", "AIR PATROLS", "EAST ASIA · SECURITY",
      "Japan rejects China's East China Sea claims",
@@ -97,7 +97,7 @@ ALSO = [
     ("BANGLADESH", "ADB lends $350m for schools", "ADB"),
     ("NVIDIA", "Shares −2.4% premarket, $148.12", "FINNHUB"),
     ("US DATA", "Jobless claims 08:30, ISM 10:00 ET", "TODAY"),
-    ("NEPAL", "Kathmandu Valley Vision 2040 launched", "IA"),
+    ("NEPAL", "Plan to declare 3,915 missing dead", "ANNAPURNA"),
 ]
 
 NOT_TODAY = (
