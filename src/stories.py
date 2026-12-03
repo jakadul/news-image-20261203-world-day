@@ -20,15 +20,18 @@ LEAD = [
     ("war", "25 KILLED", "UKRAINE · WAR",
      "Ukraine counts at least 25 dead from Russian strikes",
      "German embassy and National Opera hit in Kyiv; 90+ hurt. Thursday: a strike on an Obolon mall kills 4.",
-     "BBC · REUTERS", "CONFIRMED", 30.5, 50.4),
+     "BBC · REUTERS", "CONFIRMED", 30.5, 50.4,
+     "Strikes now hit embassies; NATO warns the war could spread."),
     ("train", "VISIT ENDS", "CHINA · NORTH KOREA",
      "Kim Jong Un ends China state visit, heads home",
      "Seoul's spy agency expected him back Thursday after talks with Xi; his first trip billed a 'state visit'.",
-     "YONHAP · NIS", "REPORTED", 116.4, 39.9),
+     "YONHAP · NIS", "REPORTED", 116.4, 39.9,
+     "Closer Beijing–Pyongyang ties before the G20 in Miami."),
     ("climate", "+2°C", "GLOBAL · CLIMATE",
      "November is first month past 2°C of warming",
      "AFP analysis of Copernicus data; daily record of 2.24°C above 1850–1900 on 23 November.",
-     "AFP · COPERNICUS", "REPORTED", None, None),
+     "AFP · COPERNICUS", "REPORTED", None, None,
+     "A month, not the long-term average Paris counts."),
 ]
 
 PANELS = [
@@ -41,13 +44,13 @@ PANELS = [
      "Missile intercepted over the capital; office block struck.",
      "ARAB NEWS · SPA", "CONFIRMED", 46.7, 24.7),
     ("chip", "10:00 ET", "UNITED STATES · TECH",
-     "Nvidia's Huang faces Senate over China chips",
+     "Nvidia's Huang testifies on China chips",
      "Banking Committee asks if AI chips slipped past export curbs.",
      "AL JAZEERA", "TODAY", -77.0, 38.9),
-    ("files", "UNANIMOUS","UNITED STATES · LAW",
-     "Senate passes Epstein files bill unanimously",
-     "A day after the House voted 419–4; it goes to Trump.",
-     "ONETURN · MESKEREM", "REPORTED", -77.0, 38.9),
+    ("blockade", "85.8% INFLATION", "IRAN · ENERGY",
+     "Iran vows to break the US naval blockade",
+     "Dollar at 305,200 tomans; 33 ship strikes in Hormuz in November.",
+     "TOI · GUARDIAN", "REPORTED", 56.3, 26.6),
     ("church", "LEO XIV", "VATICAN · WEST BANK",
      "Pope condemns attacks on West Bank churches",
      "Calls Taybeh church arson 'racist and anti-Christian'.",
@@ -66,7 +69,7 @@ PANELS = [
      "UN · AL JAZEERA", "OFFICIAL", 32.5, 15.6),
     ("jets", "AIR PATROLS", "EAST ASIA · SECURITY",
      "Japan rejects China's East China Sea claims",
-     "Beijing announces combat-readiness patrols near the Senkakus.",
+     "Beijing sets combat-ready air patrols near the Senkakus.",
      "SCMP · BLOOMBERG", "REPORTED", 123.5, 25.8),
     ("market", "DOW −208", "MARKETS",
      "Wall Street futures slip as AI stocks sold",
@@ -75,26 +78,25 @@ PANELS = [
 ]
 
 ALSO = [
-    ("KYIV", "Mall strike in Obolon kills 4, mayor says", "REUTERS"),
-    ("KHARKIV", "Six killed at a city bus station", "BBC"),
-    ("IRAN", "Vows to break US blockade; inflation 85.8%", "TOI"),
-    ("YEMEN", "Houthis claim 124 Saudi strikes (claim)", "IA"),
-    ("US", "NSA: AI finds threaten encryption", "KOREA HERALD"),
-    ("CAMBODIA", "Seized 3 ships with N. Korean cargo", "US DOC"),
-    ("UN", "El Niño to last through March: WMO", "UN"),
-    ("UN RACE", "UAE's Nusseibeh puts Sudan first in SG bid", "AJ"),
-    ("ITALY", "Salvini calls 'Islamic hatred' top problem", "AJ"),
-    ("ETHIOPIA", "Abiy remark on 100,000 Eritreans draws fire", "ADDIS"),
-    ("HORN", "'97 killed' border-strike claim unverified", "FACT-CHECK"),
-    ("MEXICO", "Baja California floods force evacuations", "WIRES"),
-    ("BANGLADESH", "ADB approves $350m for schools", "ADB"),
+    ("KYIV", "Mall strike in Obolon kills 4", "REUTERS"),
+    ("KHARKIV", "6 killed at a bus station", "BBC"),
+    ("US SENATE", "Epstein files bill passes unanimously", "ONETURN"),
+    ("YEMEN", "Houthis claim 124 Saudi strikes", "CLAIM"),
+    ("US", "NSA: AI finds threaten encryption", "K. HERALD"),
+    ("CAMBODIA", "3 ships with N. Korean cargo seized", "US DOC"),
+    ("CLIMATE", "WMO: El Niño to last through March", "UN"),
+    ("UN", "UAE candidate puts Sudan first in SG race", "AJ"),
+    ("ITALY", "Salvini: 'Islamic hatred' top problem", "AJ"),
+    ("ETHIOPIA", "Abiy's Eritrea remark draws fire", "ADDIS"),
+    ("HORN", "'97 killed' strike claim unverified", "FACT-CHECK"),
+    ("MEXICO", "Baja California floods: evacuations", "WIRES"),
+    ("BANGLADESH", "ADB lends $350m for schools", "ADB"),
+    ("NVIDIA", "Shares −2.4% premarket, $148.12", "FINNHUB"),
+    ("US DATA", "Jobless claims 08:30, ISM 10:00 ET", "TODAY"),
     ("NEPAL", "Kathmandu Valley Vision 2040 launched", "IA"),
-    ("INDIA", "CBI raids Kolkata, Howrah in bank fraud", "IA"),
-    ("AVIATION", "Air India expands Delhi–Sydney flights", "IA"),
 ]
 
 NOT_TODAY = (
-    "Kim Keon Hee's 4-year term upheld 19 Nov · Fort Hood execution stayed 1 Dec · "
-    "UAE quit the Sudan Quad 2 Dec · PNG voted down Bougainville bid 81–25 on 2 Dec · "
-    "Epstein estate $35m deal 2 Dec"
+    "Kim Keon Hee term upheld 19 Nov · Fort Hood execution stayed 1 Dec · "
+    "UAE left Sudan Quad 2 Dec · PNG Bougainville vote 2 Dec"
 )

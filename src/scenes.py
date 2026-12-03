@@ -250,4 +250,24 @@ def market():
     return _svg(b)
 
 
-SCENES = {f.__name__: f for f in (war, train, climate, boat, riyadh, chip, files, church, haiti, space, famine, jets, market)}
+def blockade():
+    d = _sky("gsky", "#e9b872", "#f7e3bd")
+    b = '<rect width="320" height="120" fill="url(#gsky)"/><circle cx="60" cy="34" r="14" fill="#fff3cf"/>'
+    # Iranian coast with mountains, Gulf water
+    b += '<polygon points="0,62 40,40 80,56 130,34 180,58 220,44 320,60 320,70 0,70" fill="#b88a5a"/>'
+    b += '<rect y="68" width="320" height="52" fill="#1e6f8c"/>'
+    for x in range(-10, 330, 30):
+        b += f'<path d="M{x} 108 q8 -5 15 0 t15 0" fill="none" stroke="#8fd0e4" stroke-width="1.5"/>'
+    # tanker
+    b += '<path d="M24 84 h120 l-10 16 h-104 z" fill="#8b2e2e"/><rect x="30" y="80" width="100" height="5" fill="#3a3a3a"/>'
+    b += '<rect x="116" y="68" width="18" height="13" fill="#f0f0f0"/><rect x="122" y="60" width="4" height="9" fill="#333"/>'
+    # warship with gun
+    b += '<path d="M190 88 h104 l-12 12 h-84 z" fill="#6b7480"/><rect x="226" y="76" width="30" height="13" fill="#7d8692"/>'
+    b += '<rect x="238" y="64" width="4" height="13" fill="#5a626d"/><rect x="204" y="82" width="16" height="6" fill="#5a626d"/>'
+    b += '<line x1="204" y1="84" x2="186" y2="80" stroke="#5a626d" stroke-width="2.5"/>'
+    # dashed line between them: the blockade
+    b += '<line x1="160" y1="72" x2="160" y2="118" stroke="#b3261e" stroke-width="2.5" stroke-dasharray="6 4"/>'
+    return _svg(b, d)
+
+
+SCENES = {f.__name__: f for f in (war, train, climate, boat, riyadh, chip, files, church, haiti, space, famine, jets, market, blockade)}

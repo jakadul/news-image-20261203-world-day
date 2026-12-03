@@ -12,10 +12,11 @@ e = html.escape
 
 
 def panel(n, story):
-    scene, tag, region, head, line, src, badge, _lon, _lat = story
+    scene, tag, region, head, line, src, badge, _lon, _lat = story[:9]
+    why = f'<div class="why"><b>WHY IT MATTERS</b> {e(story[9])}</div>' if len(story) > 9 else ''
     return (f'<div class="p"><div class="pic">{SCENES[scene]()}<div class="num">{n}</div>'
             f'<div class="tag">{e(tag)}</div></div><div class="body"><div class="reg">{e(region)}</div>'
-            f'<h2>{e(head)}</h2><p>{e(line)}</p><div class="foot"><span class="src">{e(src)}</span>'
+            f'<h2>{e(head)}</h2><p>{e(line)}</p>{why}<div class="foot"><span class="src">{e(src)}</span>'
             f'<span class="badge {badge}">{badge}</span></div></div></div>')
 
 
@@ -38,7 +39,7 @@ def page():
                + world_map(pins) + '</div>')
     out.append(f'<div class="box"><h3>ALSO ON THURSDAY 3 DECEMBER<span>{len(ALSO)} MORE</span></h3><div class="also">'
                + "".join(f'<div><b>{e(r)}</b> {e(t)} <i>{e(s)}</i></div>' for r, t, s in ALSO) + '</div></div></div>')
-    out.append(f'<div class="notday"><b>NOT 3 DECEMBER, SO NOT SHOWN AS NEWS:</b> {e(NOT_TODAY)}</div>')
+    out.append(f'<div class="notday"><b>NOT 3 DECEMBER, LEFT OUT:</b> {e(NOT_TODAY)}</div>')
     out.append('<div class="legend"><span>Every story above happened or was first reported on Thursday 3 December 2026 '
                '(any time zone). Scenes are drawn, not photographs.</span>'
                '<span>CONFIRMED 2+ outlets · REPORTED 1 · OFFICIAL · TODAY / FORECAST: scheduled</span></div>')

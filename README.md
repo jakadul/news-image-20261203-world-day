@@ -6,7 +6,7 @@
 
 One illustrated front page for **Thursday 3 December 2026**: a "Thursday in numbers" strip, three lead
 panels and ten smaller ones, each with a drawn scene, a number on the picture, a source and a badge
-(CONFIRMED, REPORTED, OFFICIAL, TODAY, FORECAST), a world map pinning the 13 panels, 16 more stories
+(CONFIRMED, REPORTED, OFFICIAL, TODAY, FORECAST), a world map pinning the 13 panels, 16 more stories (including the Senate's unanimous Epstein files vote)
 under "Also on Thursday 3 December" and a date check naming items that belong to other days.
 
 ## Stories and sources
@@ -19,7 +19,7 @@ under "Also on Thursday 3 December" and a date check naming items that belong to
 | 4 | Boat from Senegal capsizes off Mauritania: 224 dead, 171 survivors of ~395 | BBC |
 | 5 | Intercepted Houthi missile debris hits a Riyadh office tower, 4 injured | Arab News |
 | 6 | Nvidia's Jensen Huang before the Senate Banking Committee on AI chips and China, 10:00 ET | Al Jazeera, Senate Banking |
-| 7 | Senate passes Epstein Files Transparency Act II unanimously (House 419–4) | Meskerem morning brief |
+| 7 | Iran vows to break the US naval blockade; inflation 85.8%, dollar at 305,200 tomans | Times of Israel, Guardian (via 10 Things) |
 | 8 | Pope Leo XIV condemns attacks on West Bank churches (Taybeh) | AP |
 | 9 | Haiti deploys Salvadoran troops to retake gang territory | France 24 |
 | 10 | Europa Clipper's Earth flyby, closest approach 20:14 UTC, ~3,200 km | NASA JPL |
